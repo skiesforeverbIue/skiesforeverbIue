@@ -1,6 +1,6 @@
 <p align="center"> ˗ˏˋ ★ ˎˊ˗ <a href="https://yourlocalmizook.atabook.org/">ata</a> ✧ <a href="https://ankiiiis.straw.page">straw</a>  ˗ˏˋ ★ ˎˊ˗ </p>
 <p align="center"> <img width="150" height="85" src="https://i.pinimg.com/736x/ff/66/d2/ff66d253b8bbf43330d17e3c99d50b0c.jpg"/> <img src="https://cdn.pfps.gg/banners/5770-spongebob-dance.gif"/>  <img width="150" height="85" src="https://i.pinimg.com/736x/1e/eb/98/1eeb98ddbaa4349153a5bbcb67001c90.jpg"/> 
-<p align="center"> <img width="60" src="https://komarev.com/ghpvc/?username=skiesforeverbIue&label=stars&color=b87474" alt="IHATECODEING"> 
+<p align="center"> <img width="60" src="https://komarev.com/ghpvc/?username=skiesforeverbIue&label=stars&color=b87474" alt="IHATECODEING">  </p>
 <div align="center"> c+h always welcome unless i have dni in my name! </div>
 <div align="center"> inconsistent pony town style.. bare with me LOL </div>
 <div align="center"> ✰i love all my friends✰ .ᐟ  </div>
